@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "943275211037",
+    "project_id": "lab4-ammar-9559d",
+    "storage_bucket": "lab4-ammar-9559d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:943275211037:android:26ac2a5a49d25c3c5509f4",
+        "android_client_info": {
+          "package_name": "com.example.lab4_ammar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPjnfUehpjskWIXt7pN917GF7RFYunsz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
